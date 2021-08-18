@@ -67,3 +67,12 @@ export OSRM=/home/postit/cecdss-backend/data/california-latest.osrm
 
 srun node ./cecdss-backend/runSupplyCurve.js
 ```
+### Example CSV containing two facilities, with Burney running through 3 treatments
+
+`facilities-to-run-supply-curve.csv`
+```
+Burney,40.879,-121.727,1
+Burney,40.879,-121.727,2
+Burney,40.879,-121.727,3
+Anderson,40.4282,-122.275,1
+```
