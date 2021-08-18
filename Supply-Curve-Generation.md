@@ -20,15 +20,16 @@ OLDIFS=$IFS
 IFS=','
 [ ! -f $INPUT ] && { echo "$INPUT file not found"; exit 99; }
 
-while IFS=, read -r name latitude longitude
+while IFS=, read -r name latitude longitude treatment
 do
-    echo "$name and $latitude and $longitude"
- 
+    echo "$name and $latitude and $longitude and $treatment"
+
     export FACILITY_NAME=$name
     export FACILITY_LAT=$latitude
     export FACILITY_LNG=$longitude
+    export TREATMENT_ID=$treatment
 
-    export CSV_OUT=/home/postit/$name-supplyCurve.csv
+    export CSV_OUT=/home/postit/$name-$treatment-supplyCurve.csv
 
     sbatch supply-curve-processor.sh
 done < $INPUT
