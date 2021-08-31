@@ -1,3 +1,5 @@
+## Currently Not Utilized.  Documentation here for planning purposes:
+
 Create the supply curve docker image
 
 `docker build . -t srkirkland/cec-supply -f Dockerfile-supplyCurve`
