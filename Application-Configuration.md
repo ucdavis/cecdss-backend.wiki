@@ -6,4 +6,4 @@ OSRM files are expected to be found in the `./data` directory -- use Azure Stora
 
 ## Initial Startup
 
-Cold startup can be pretty slow, presumably because of the size of OSRM files that need to be streamed from file storage. As a workaround I'm currently mapping remote storage to `./dataremote` and then using the Bash Azure site tools to copy all the files to `./data` (using `cp -r dataremote data`).  An Azure app service plan can store 10GB so we should have plenty of space to store a copy, though it means when OSRM files are updated this process needs to be followed again.
+Cold startup can be pretty slow, presumably because of the size of OSRM files that need to be streamed from file storage. As a workaround I'm currently mapping remote storage to `./dataremote` and then using the Bash Azure site tools to copy all the files to `./data` (using `cp dataremote/* data/`).  An Azure app service plan can store 10GB so we should have plenty of space to store a copy, though it means when OSRM files are updated this process needs to be followed again.
