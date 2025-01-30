@@ -1,4 +1,6 @@
-# Forest Resource and Renewable Energy Decision Support System (FRREDSS) V2
+# Overview
+
+Welcome to the developer guide for the v2 of the FRREDSS app!
 
 Forest Resource and Renewable Energy Decision Support System (FRREDSS) is an Online Application for Decision Support in Siting Woody Biomass to Electricity Facilities in California.
 
