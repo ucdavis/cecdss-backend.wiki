@@ -4,7 +4,7 @@ Welcome to the cecdss-backend wiki!
 
 This documentation provides installation and usage instructions for backend specific tasks.
 
-Check out the developer guide for complete setup and usage instructions.
+Check out the [developer guide](#https://github.com/ucdavis/cecdss-backend/wiki/Dev-Guide-for-FRREDSS-V2) for complete setup and usage instructions.
 
 ## Table of Contents
 
